@@ -1,0 +1,7 @@
+{
+  "name": "Markova AI - GenAI Branding Suite",
+  "description": "An intelligent branding automation platform for creating logos, taglines, and rich brand descriptions using Google Gemini API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
